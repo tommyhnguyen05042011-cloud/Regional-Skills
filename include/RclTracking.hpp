@@ -375,7 +375,7 @@ public:
     RclTracking(lemlib::Chassis* chassis_,
                 int frequencyHz_ = 20,
                 bool autoSync_ = true,
-                double minDelta_ = 0.5,
+                double minDelta_ = 0.3,
                 double maxDelta_ = 3.0,
                 double maxDeltaFromLemlib_ = 5.0,
                 double maxSyncPerSec_ = 2.0,

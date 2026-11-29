@@ -30,7 +30,6 @@ void initialize() {
 	chassis.calibrate();
 	chassis.setPose(-60.9, 0, 270, false);
 	RclMain.setRclPose(Pose(-60.9, 0, 270));
-	RclMain.startAccumulating();
 	chassis.setBrakeMode(E_MOTOR_BRAKE_HOLD);
 	RclMain.startTracking();
 
@@ -39,7 +38,7 @@ void initialize() {
 	Task([&] {
 		while (true) {
 			lcd::print(0, "X: %.1f | Y: %.1f | Theta: %.1f",
-					   chassis.getPose().x, chassis.getPose().y, fmod(chassis.getPose().theta, 360.0));
+					   RclMain.getRclPose().x, RclMain.getRclPose().y, fmod(RclMain.getRclPose().theta, 360.0));
 			lcd::print(1, "Lift Position: %d", lift_rotation.get_position());
 			delay(100);
     	}

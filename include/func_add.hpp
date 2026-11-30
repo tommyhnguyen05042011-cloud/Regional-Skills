@@ -10,7 +10,7 @@ inline bool manual = false; /* state of control, manual or macroed.
 inline bool flipperState = false;
 inline int liftTarget;
 inline int liftError;
-inline float liftkP = 0.035;
+inline float liftkP = 0.02;
 inline bool toggleRed = true;
 
 inline void macro_lift() {

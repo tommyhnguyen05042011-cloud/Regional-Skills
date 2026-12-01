@@ -17,7 +17,7 @@ inline void macro_lift() {
 	while (true) {
         if (!manual) {
             if (level == 0) {
-                liftTarget = -2000;
+                liftTarget = -5000;
             } else if (level == 1) {
                 liftTarget = 37000;
             } else if (level == 2) {
@@ -28,8 +28,8 @@ inline void macro_lift() {
                 liftTarget = 113000;
             }
             liftError = liftTarget - lift_rotation.get_position();
-            if ((liftError * liftkP) < -80) { // capping negative power to -80 volts
-                lift.move(-80);
+            if ((liftError * liftkP) < -90) { // capping negative power to -80 volts
+                lift.move(-90);
             } else {
                 lift.move(liftError * liftkP);
             }

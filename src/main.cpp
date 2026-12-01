@@ -58,10 +58,10 @@ void autonomous() {
 
 	// preload -> goal #1
 	chassis.moveToPoint(-50, 0, 500, {.forwards = false, .maxSpeed = 80});
-	chassis.turnToPoint(-47.5, -20, 400, {.forwards = false, .maxSpeed = 70});
+	chassis.turnToPoint(-47, -20, 400, {.forwards = false, .maxSpeed = 70});
 	RclMain.updateBotPose(&left_rcl);
 	RclMain.updateBotPose(&front_rcl);
-	chassis.moveToPoint(-47.5, -19, 900, {.forwards = false, .maxSpeed = 80});
+	chassis.moveToPoint(-47, -18.7, 900, {.forwards = false, .maxSpeed = 80});
 	chassis.waitUntilDone();
 	RclMain.setRclPose(Pose(-47, -16));
 	RclMain.updateBotPose(&left_rcl);

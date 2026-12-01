@@ -17,7 +17,7 @@ inline void macro_lift() {
 	while (true) {
         if (!manual) {
             if (level == 0) {
-                lift.move((-2000 - lift_rotation.get_position()) * 0.01);
+                lift.move((0 - lift_rotation.get_position()) * 0.01);
             } else if (level == 1) {
                 liftTarget = 37000;
             } else if (level == 2) {

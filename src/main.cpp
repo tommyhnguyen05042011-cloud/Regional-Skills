@@ -114,7 +114,7 @@ void autonomous() {
 	chassis.turnToHeading(180, 700, {.maxSpeed = 60});
 	chassis.moveToPoint(-50, -25, 1200, {.forwards = false, .maxSpeed = 50});
 	chassis.waitUntilDone();
-	delay(300);
+	delay(200);
 	liftTarget = 45000;
 	delay(250);
 	claw.move(-127);

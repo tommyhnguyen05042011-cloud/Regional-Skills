@@ -133,7 +133,7 @@ void autonomous() {
 	delay(200);
 	chassis.setPose(-58.74, -58.83, 90);
 	RclMain.setRclPose(Pose(-58.74, -58.83, 90));
-	chassis.moveToPoint(-47, -49, 1200, {.maxSpeed = 70});
+	chassis.moveToPoint(-47, -47, 1200, {.maxSpeed = 70});
 	delay(400);
 	liftTarget = 24000;
 	chassis.turnToHeading(270, 700, {.maxSpeed = 60});

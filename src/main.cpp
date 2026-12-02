@@ -108,7 +108,7 @@ void autonomous() {
 	RclMain.updateBotPose(&right_rcl);
 	delay(150);
 	liftTarget = 65000;
-	delay(500);
+	delay(150);
 	chassis.moveToPoint(-49, -47.5, 700, {.forwards = false});
 	chassis.turnToHeading(180, 800, {.maxSpeed = 50});
 	chassis.moveToPoint(-50, -25, 1200, {.forwards = false, .maxSpeed = 50});

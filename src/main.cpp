@@ -151,10 +151,10 @@ void autonomous() {
 	chassis.moveToPoint(-47, -57.5, 1500, {.maxSpeed = 90});
 	delay(100);
 	liftTarget = -5000;
-	chassis.turnToHeading(90, 500, {.maxSpeed = 90});
+	chassis.turnToHeading(90, 800, {.maxSpeed = 70});
 	claw.move(127);
-	// chassis.moveToPose(-68, -58.3, 90, 1200, {.forwards = false, .maxSpeed = 40});
-	// chassis.waitUntilDone();
+	chassis.moveToPose(-68, -58.3, 90, 1200, {.forwards = false, .maxSpeed = 40});
+	chassis.waitUntilDone();
 	// delay(200);
 	// chassis.setPose(-58.7, -58.8, 90);
 	// RclMain.setRclPose(Pose(-58.7, -58.8, 90));

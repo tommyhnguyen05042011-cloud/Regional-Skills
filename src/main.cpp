@@ -261,15 +261,16 @@ void autonomous() {
 	chassis.moveToPoint(-47, -47, 1200, {.maxSpeed = 70});
 	delay(400);
 	liftTarget = 88000;
-	// chassis.turnToHeading(180, 500, {.maxSpeed = 60});
-	// chassis.moveToPoint(-45.5, -28, 1300, {.forwards = false, .maxSpeed = 70});
-	// chassis.waitUntilDone();
-	// RclMain.setRclPose(Pose(-47, -31));
-	// RclMain.updateBotPose(&left_rcl);
-	// liftTarget = 70000;
-	// delay(500);
-	// claw.move(-127);
-	// delay(200);
+	chassis.turnToHeading(180, 700, {.maxSpeed = 60});
+	chassis.moveToPoint(-47.2, -29, 1300, {.forwards = false, .maxSpeed = 50});
+	chassis.waitUntilDone();
+	chassis.setPose(-47.2, -29, 180);
+	RclMain.setRclPose(Pose(-47.2, -29, 180));
+	RclMain.updateBotPose(&left_rcl);
+	liftTarget = 70000;
+	delay(500);
+	claw.move(-127);
+	delay(200);
 
 	// // matchload pin -> toggle
 	// chassis.moveToPoint(-47, -56, 1000, {.maxSpeed = 70});

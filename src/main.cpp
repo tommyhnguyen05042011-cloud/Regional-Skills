@@ -61,7 +61,7 @@ void autonomous() {
 	chassis.turnToPoint(-47.5, -20, 400, {.forwards = false, .maxSpeed = 70});
 	RclMain.updateBotPose(&left_rcl);
 	RclMain.updateBotPose(&front_rcl);
-	chassis.moveToPoint(-47.5, -18.3, 1000, {.forwards = false, .maxSpeed = 60});
+	chassis.moveToPoint(-47.5, -19, 1000, {.forwards = false, .maxSpeed = 60});
 	chassis.waitUntilDone();
 	RclMain.setRclPose(Pose(-47, -16.8));
 	RclMain.updateBotPose(&left_rcl);

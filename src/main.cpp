@@ -258,36 +258,39 @@ void autonomous() {
 	delay(200);
 	chassis.setPose(-58.74, -58.83, 90);
 	RclMain.setRclPose(Pose(-58.74, -58.83, 90));
-	chassis.moveToPoint(-47, -47, 1200, {.maxSpeed = 70});
+	chassis.moveToPoint(-46, -47, 1200, {.maxSpeed = 70});
 	delay(400);
 	liftTarget = 88000;
 	chassis.turnToHeading(180, 700, {.maxSpeed = 60});
-	chassis.moveToPoint(-47.2, -29, 1300, {.forwards = false, .maxSpeed = 50});
+	chassis.moveToPoint(-46, -29, 1300, {.forwards = false, .maxSpeed = 50});
 	chassis.waitUntilDone();
-	chassis.setPose(-47.2, -29, 180);
-	RclMain.setRclPose(Pose(-47.2, -29, 180));
+	chassis.setPose(-47, -31, 180);
+	RclMain.setRclPose(Pose(-47, -31, 180));
 	RclMain.updateBotPose(&left_rcl);
 	liftTarget = 70000;
 	delay(500);
 	claw.move(-127);
 	delay(200);
 
-	// // matchload pin -> toggle
-	// chassis.moveToPoint(-47, -56, 1000, {.maxSpeed = 70});
-	// chassis.turnToHeading(90, 700, {.maxSpeed = 90});
-	// claw.move(127);
-	// liftTarget = -5000;
-	// chassis.moveToPoint(-62, -58.5, 1500, {.forwards = false, .maxSpeed = 40});
-	// chassis.waitUntilDone();
-	// chassis.setPose(-58.74, -58.83, 90);
-	// RclMain.setRclPose(Pose(-58.74, -58.83, 90));
-	// chassis.moveToPoint(-23.5, -23.5, 1200, {.maxSpeed = 80});
-	// delay(350);
-	// liftTarget = 15000;
-	// chassis.moveToPoint(4, -23.5, 600, {.maxSpeed = 80});
-	// chassis.turnToHeading(180, 700, {.maxSpeed = 70});
-	// chassis.moveToPoint(4, -63, 1300, {.maxSpeed = 60});
-	// delay(1000);
+	// matchload pin -> toggle
+	chassis.moveToPoint(-47, -56, 1500, {.maxSpeed = 70});
+	delay(100);
+	liftTarget = -5000;
+	chassis.turnToHeading(90, 500, {.maxSpeed = 90});
+	claw.move(127);
+	chassis.moveToPose(-65.5, -58.3, 270, 800, {.forwards = false, .maxSpeed = 40});
+	chassis.waitUntilDone();
+	delay(200);
+	chassis.setPose(-58.74, -58.83, 90);
+	RclMain.setRclPose(Pose(-58.74, -58.83, 90));
+	chassis.moveToPoint(-23.5, -32, 1200, {.maxSpeed = 80});
+	delay(350);
+	liftTarget = 15000;
+	chassis.moveToPoint(4, -32, 600, {.maxSpeed = 80});
+	chassis.turnToHeading(180, 700, {.maxSpeed = 70});
+	chassis.moveToPoint(4, -63, 1300, {.maxSpeed = 60});
+	chassis.waitUntilDone();
+	delay(1000);
 
 	// // toggle -> center goal
 	// chassis.moveToPoint(13, -5.7, 1300, {.forwards = false, .maxSpeed = 60});

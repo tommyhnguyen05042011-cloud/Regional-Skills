@@ -113,7 +113,6 @@ void autonomous() {
 	chassis.turnToHeading(180, 800, {.maxSpeed = 50});
 	chassis.moveToPose(-50, -25, 180, 1200, {.forwards = false, .maxSpeed = 40});
 	chassis.waitUntilDone();
-	chassis.tank(-20, -20);
 	delay(200);
 	liftTarget = 45000;
 	delay(250);
@@ -121,11 +120,10 @@ void autonomous() {
 	RclMain.setRclPose(Pose(-47, -31));
 	RclMain.updateBotPose(&right_rcl);
 	RclMain.updateBotPose(&front_rcl);
-	chassis.cancelMotion();
 	delay(300);
 
 	// matchload pin -> goal #2
-	chassis.moveToPoint(-47, -56, 1500, {.maxSpeed = 80});
+	chassis.moveToPoint(-47, -56, 1500, {.maxSpeed = 70});
 	delay(100);
 	liftTarget = -5000;
 	chassis.turnToHeading(90, 500, {.maxSpeed = 90});

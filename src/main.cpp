@@ -51,7 +51,7 @@ void competition_initialize() {}
 
 void autonomous() {
 	Task auto_lift_task(lift_auto); // start macro tasks
-	liftTarget = 27000;
+	liftTarget = 25500;
 	toggleRed = true; // set toggle to red
 	claw.move(127);
 	delay(750); // wait for toggle to turn red
@@ -133,11 +133,11 @@ void autonomous() {
 	delay(200);
 	chassis.setPose(-58.74, -58.83, 90);
 	RclMain.setRclPose(Pose(-58.74, -58.83, 90));
-	chassis.moveToPoint(-47, -50, 1200, {.maxSpeed = 70});
+	chassis.moveToPoint(-47, -49, 1200, {.maxSpeed = 70});
 	delay(400);
 	liftTarget = 24000;
 	chassis.turnToHeading(270, 700, {.maxSpeed = 60});
-	// chassis.moveToPose(-29.5, -48, 272, 1300, {.forwards = false, .maxSpeed = 50});
+	// chassis.moveToPose(-29.5, -49, 272, 1300, {.forwards = false, .maxSpeed = 50});
 	// chassis.waitUntilDone();
 	// chassis.setPose(-31, -47, 270);
 	// RclMain.setRclPose(Pose(-31, -47, 270));

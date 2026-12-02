@@ -100,7 +100,7 @@ void autonomous() {
 	chassis.moveToPoint(-23.5, -23.5, 900, {.maxSpeed = 80});
 	chassis.turnToPoint(-45, -44.5, 350, {.forwards = false});
 	liftTarget = -5000;
-	chassis.moveToPoint(-45, -44.5, 600, {.forwards = false, .maxSpeed = 70});
+	chassis.moveToPoint(-45, -44.5, 550, {.forwards = false, .maxSpeed = 70});
 	claw.move(127);
 	chassis.moveToPoint(-45, -44.5, 850, {.forwards = false, .maxSpeed = 30});
 	chassis.waitUntilDone();
@@ -111,7 +111,7 @@ void autonomous() {
 	delay(500);
 	chassis.moveToPoint(-49, -47.5, 700, {.forwards = false});
 	chassis.turnToHeading(180, 800, {.maxSpeed = 50});
-	chassis.moveToPose(-50, -25, 180, 1200, {.forwards = false, .maxSpeed = 40});
+	chassis.moveToPoint(-50, -25, 1200, {.forwards = false, .maxSpeed = 50});
 	chassis.waitUntilDone();
 	delay(200);
 	liftTarget = 45000;

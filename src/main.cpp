@@ -137,7 +137,7 @@ void autonomous() {
 	delay(400);
 	liftTarget = 24000;
 	chassis.turnToHeading(270, 700, {.maxSpeed = 60});
-	chassis.moveToPoint(-29, -46.2, 1300, {.forwards = false, .maxSpeed = 50});
+	chassis.moveToPoint(-28, -46.2, 1300, {.forwards = false, .maxSpeed = 50});
 	chassis.waitUntilDone();
 	RclMain.setRclPose(Pose(-31, -47));
 	RclMain.updateBotPose(&left_rcl);
@@ -147,7 +147,7 @@ void autonomous() {
 	delay(200);
 
 	// matchload stack #1 -> goal #2
-	chassis.moveToPoint(-47, -58, 1000, {.maxSpeed = 90});
+	chassis.moveToPoint(-47, -58.5, 1000, {.maxSpeed = 90});
 	chassis.turnToHeading(90, 700, {.maxSpeed = 90});
 	claw.move(127);
 	liftTarget = -5000;

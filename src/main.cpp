@@ -85,15 +85,16 @@ void autonomous() {
 	RclMain.updateBotPose(&left_rcl);
 	delay(150);
 	liftTarget = 38000;
-	chassis.moveToPoint(-22, -26.5, 600, {.forwards = false});
+	chassis.moveToPoint(-22, -26.8, 600, {.forwards = false});
 	chassis.turnToHeading(90, 600, {.maxSpeed = 60});
-	chassis.moveToPose(-45.5, -26.5, 90, 1000, {.forwards = false});
+	chassis.moveToPose(-47, -26.8, 90, 1000, {.forwards = false});
 	chassis.waitUntilDone();
 	liftTarget = 19000;
-	delay(100);
+	delay(200);
 	RclMain.setRclPose(Pose(-39.5, -23.5));
 	RclMain.updateBotPose(&right_rcl);
 	claw.move(-127);
+	delay(100);
 
 	// stack #2 -> goal #1
 	chassis.moveToPoint(-23.5, -23.5, 900, {.maxSpeed = 80});

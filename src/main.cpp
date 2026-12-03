@@ -120,17 +120,17 @@ void autonomous() {
 	RclMain.updateBotPose(&front_rcl);
 
 	// matchload pin -> goal #2
-	chassis.moveToPoint(-47, -55.6, 1500, {.maxSpeed = 60});
+	chassis.moveToPoint(-47, -54, 1500, {.maxSpeed = 60});
 	delay(100);
 	liftTarget = -5000;
 	chassis.turnToHeading(90, 500, {.maxSpeed = 90});
 	claw.move(127);
-	chassis.moveToPose(-67, -58.5, 90, 1200, {.forwards = false, .maxSpeed = 40});
+	chassis.moveToPoint(-67, -58.5, 1000, {.forwards = false, .maxSpeed = 60});
 	chassis.waitUntilDone();
 	delay(200);
 	chassis.setPose(-58.74, -58.83, 90);
 	RclMain.setRclPose(Pose(-58.74, -58.83, 90));
-	chassis.moveToPoint(-47, -47.2, 1200, {.maxSpeed = 70});
+	chassis.moveToPoint(-47, -48, 1200, {.maxSpeed = 70});
 	delay(400);
 	liftTarget = 24000;
 	chassis.turnToHeading(270, 700, {.maxSpeed = 60});
@@ -143,12 +143,12 @@ void autonomous() {
 	delay(200);
 
 	// matchload stack #1 -> goal #2
-	chassis.moveToPoint(-47, -57.7, 1200, {.maxSpeed = 90});
+	chassis.moveToPoint(-47, -55.5, 1200, {.maxSpeed = 90});
 	delay(100);
 	liftTarget = -5000;
 	chassis.turnToHeading(90, 600, {.maxSpeed = 90});
 	claw.move(127);
-	chassis.moveToPose(-68, -58, 90, 1200, {.forwards = false, .maxSpeed = 40});
+	chassis.moveToPose(-68, -58, 90, 1000, {.forwards = false, .maxSpeed = 40});
 	chassis.waitUntilDone();
 	delay(200);
 	chassis.setPose(-58.74, -58.83, 90);
@@ -166,14 +166,13 @@ void autonomous() {
 	delay(200);
 
 	// matchload stack #2 -> goal #2
-	chassis.moveToPoint(-47, -57, 1200, {.maxSpeed = 90});
+	chassis.moveToPoint(-47, -56, 1200, {.maxSpeed = 90});
 	delay(100);
 	liftTarget = -5000;
 	chassis.turnToHeading(90, 500, {.maxSpeed = 90});
 	claw.move(127);
 	chassis.moveToPose(-68, -57.3, 90, 1000, {.forwards = false, .maxSpeed = 50});
 	chassis.waitUntilDone();
-	delay(200);
 	chassis.setPose(-58.74, -58.83, 90);
 	RclMain.setRclPose(Pose(-58.74, -58.83, 90));
 	chassis.moveToPoint(-47, -47, 1100, {.maxSpeed = 70});
@@ -190,14 +189,13 @@ void autonomous() {
 	delay(200);
 
 	// matchload stack #3 -> goal #2
-	chassis.moveToPoint(-47, -57, 1200, {.maxSpeed = 90});
+	chassis.moveToPoint(-47, -56.5, 1200, {.maxSpeed = 90});
 	delay(100);
 	liftTarget = -5000;
 	chassis.turnToHeading(90, 600, {.maxSpeed = 90});
 	claw.move(127);
 	chassis.moveToPose(-68, -57.3, 90, 1000, {.forwards = false, .maxSpeed = 50});
 	chassis.waitUntilDone();
-	delay(200);
 	chassis.setPose(-58.74, -58.83, 90);
 	RclMain.setRclPose(Pose(-58.74, -58.83, 90));
 	chassis.moveToPoint(-47, -47, 1100, {.maxSpeed = 70});
@@ -214,14 +212,13 @@ void autonomous() {
 	delay(200);
 
 	// matchload stack #4 -> goal #2
-	chassis.moveToPoint(-47, -57, 1200, {.maxSpeed = 90});
+	chassis.moveToPoint(-47, -56.5, 1200, {.maxSpeed = 90});
 	delay(100);
 	liftTarget = -5000;
 	chassis.turnToHeading(90, 600, {.maxSpeed = 90});
 	claw.move(127);
 	chassis.moveToPose(-68, -57.3, 90, 1000, {.forwards = false, .maxSpeed = 50});
 	chassis.waitUntilDone();
-	delay(200);
 	chassis.setPose(-58.74, -58.83, 90);
 	RclMain.setRclPose(Pose(-58.74, -58.83, 90));
 	chassis.moveToPoint(-47, -47, 1100, {.maxSpeed = 70});
@@ -238,14 +235,13 @@ void autonomous() {
 	delay(200);
 
 	// matchload stack #1 -> goal #1
-	chassis.moveToPoint(-47, -57, 1200, {.maxSpeed = 90});
+	chassis.moveToPoint(-47, -56.5, 1200, {.maxSpeed = 90});
 	delay(100);
 	liftTarget = -5000;
 	chassis.turnToHeading(90, 600, {.maxSpeed = 90});
 	claw.move(127);
 	chassis.moveToPose(-68, -57.3, 90, 1000, {.forwards = false, .maxSpeed = 50});
 	chassis.waitUntilDone();
-	delay(200);
 	chassis.setPose(-58.74, -58.83, 90);
 	RclMain.setRclPose(Pose(-58.74, -58.83, 90));
 	chassis.moveToPoint(-46, -47, 1200, {.maxSpeed = 70});
@@ -262,14 +258,13 @@ void autonomous() {
 	delay(200);
 
 	// matchload stack #2 -> goal #1
-	chassis.moveToPoint(-47, -57.3, 1200, {.maxSpeed = 90});
+	chassis.moveToPoint(-47, -54.5, 1200, {.maxSpeed = 60});
 	delay(100);
 	liftTarget = -5000;
 	chassis.turnToHeading(90, 600, {.maxSpeed = 90});
 	claw.move(127);
 	chassis.moveToPose(-68, -58, 90, 1000, {.forwards = false, .maxSpeed = 50});
 	chassis.waitUntilDone();
-	delay(200);
 	chassis.setPose(-58.74, -58.83, 90);
 	RclMain.setRclPose(Pose(-58.74, -58.83, 90));
 	chassis.moveToPoint(-46, -47, 1100, {.maxSpeed = 70});
@@ -285,18 +280,19 @@ void autonomous() {
 	claw.move(-127);
 	delay(200);
 
-	// // toggle and midfield
-	// chassis.moveToPoint(-47, -35, 500);
-	// delay(100);
-	// liftTarget = -2000;
-	// delay(1500);
-	// chassis.turnToHeading(90, 400);
-	// chassis.moveToPoint(-4, -32, 800);
-	// chassis.turnToHeading(180, 500);
-	// chassis.moveToPoint(-4, -62, 1500, {.maxSpeed = 70});
-	// chassis.waitUntilDone();
-	// delay(1000);
-	// chassis.moveToPoint(4, -10, 1000, {.forwards = false});
+	// toggle and midfield
+	chassis.moveToPoint(-47, -37, 2000);
+	delay(1000);
+	liftTarget = -5000;
+	chassis.waitUntilDone();
+	chassis.turnToPoint(-4, -33, 700);
+	claw.move(0);
+	chassis.moveToPoint(-4, -33, 800);
+	chassis.turnToHeading(180, 400);
+	chassis.moveToPoint(-4, -65, 1200, {.maxSpeed = 70});
+	chassis.waitUntilDone();
+	delay(1000);
+	chassis.moveToPoint(-4, -4, 10000);
 }
 
 void opcontrol() {

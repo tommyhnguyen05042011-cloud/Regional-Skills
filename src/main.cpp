@@ -295,9 +295,12 @@ void autonomous() {
 	delay(200);
 
 	// toggle and midfield
-	chassis.moveToPoint(-4, -32, 800);
-	delay(500);
+	chassis.moveToPoint(-47, -35, 500);
+	delay(100);
 	liftTarget = -2000;
+	delay(1500);
+	chassis.turnToHeading(90, 400);
+	chassis.moveToPoint(-4, -32, 800);
 	chassis.turnToHeading(180, 500);
 	chassis.moveToPoint(-4, -62, 1500, {.maxSpeed = 70});
 	chassis.waitUntilDone();

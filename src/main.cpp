@@ -121,7 +121,7 @@ void autonomous() {
 
 	// matchload pin -> goal #2
 	chassis.moveToPoint(-47, -53.5, 1300, {.maxSpeed = 90});
-	delay(250);
+	delay(400);
 	liftTarget = -5000;
 	chassis.turnToHeading(90, 500, {.maxSpeed = 90});
 	claw.move(127);

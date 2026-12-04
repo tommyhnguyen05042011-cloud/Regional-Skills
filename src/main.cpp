@@ -152,7 +152,7 @@ void autonomous() {
 	liftTarget = -5000;
 	chassis.turnToHeading(90, 700);
 	claw.move(127);
-	chassis.moveToPoint(-70, -55, 1300, {.forwards = false, .maxSpeed = 60});
+	chassis.moveToPoint(-68, -55, 1200, {.forwards = false, .maxSpeed = 60});
 	chassis.waitUntilDone();
 	chassis.setPose(-58.74, -58.83, 90);
 	RclMain.setRclPose(Pose(-58.74, -58.83, 90));
@@ -223,7 +223,7 @@ void autonomous() {
 	RclMain.setRclPose(Pose(-31, -47));
 	RclMain.updateBotPose(&left_rcl);
 	RclMain.updateBotPose(&front_rcl);
-	liftTarget = 70000;
+	liftTarget = 67000;
 	delay(500);
 	claw.move(-127);
 	delay(200);
@@ -278,7 +278,7 @@ void autonomous() {
 	RclMain.updateBotPose(&right_rcl);
 	RclMain.updateBotPose(&front_rcl);
 	delay(500);
-	liftTarget = 68000;
+	liftTarget = 67000;
 	delay(500);
 	claw.move(-127);
 	delay(200);
@@ -320,11 +320,11 @@ void autonomous() {
 	claw.move(0);
 	chassis.moveToPoint(-4, -33, 800);
 	chassis.turnToHeading(180, 400);
-	chassis.moveToPoint(-4, -70, 1200, {.maxSpeed = 70});
+	chassis.moveToPoint(-4, -73, 1300, {.maxSpeed = 80});
 	chassis.waitUntilDone();
 	delay(1000);
 	chassis.setBrakeMode(pros::E_MOTOR_BRAKE_COAST);
-	chassis.moveToPoint(-4, -15, 10000, {.forwards = false, .maxSpeed = 90});
+	chassis.moveToPoint(-4, -23, 1000, {.forwards = false, .maxSpeed = 90});
 }
 
 void opcontrol() {

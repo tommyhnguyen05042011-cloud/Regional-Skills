@@ -311,20 +311,20 @@ void autonomous() {
 	claw.move(-127);
 	delay(200);
 
-	// // toggle and midfield
-	// chassis.moveToPoint(-47, -37, 2000);
-	// delay(600);
-	// liftTarget = -5000;
-	// chassis.waitUntilDone();
-	// chassis.turnToPoint(-4, -33, 700);
-	// claw.move(0);
-	// chassis.moveToPoint(-4, -33, 800);
-	// chassis.turnToHeading(180, 400);
-	// chassis.moveToPoint(-4, -70, 1200, {.maxSpeed = 70});
-	// chassis.waitUntilDone();
-	// delay(1000);
-	// chassis.setBrakeMode(pros::E_MOTOR_BRAKE_COAST);
-	// chassis.moveToPoint(-4, -15, 10000, {.forwards = false, .maxSpeed = 90});
+	// toggle and midfield
+	chassis.moveToPoint(-47, -37, 2000);
+	delay(600);
+	liftTarget = -5000;
+	chassis.waitUntilDone();
+	chassis.turnToPoint(-4, -33, 700);
+	claw.move(0);
+	chassis.moveToPoint(-4, -33, 800);
+	chassis.turnToHeading(180, 400);
+	chassis.moveToPoint(-4, -70, 1200, {.maxSpeed = 70});
+	chassis.waitUntilDone();
+	delay(1000);
+	chassis.setBrakeMode(pros::E_MOTOR_BRAKE_COAST);
+	chassis.moveToPoint(-4, -15, 10000, {.forwards = false, .maxSpeed = 90});
 }
 
 void opcontrol() {
